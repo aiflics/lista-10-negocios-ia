@@ -1,1 +1,1 @@
-# lista-10-negocios-ia
+# Setup inicial
